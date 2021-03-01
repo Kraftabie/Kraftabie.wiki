@@ -19,5 +19,9 @@ This installation page is only for Windows, it is unknown if Mac users can do th
 # Now, go ahead and locate the ZIP folder.
 # Once you have located it, open up the ''datapacks'' folder you opened earlier.
 # Click and hold the ZIP folder you opened earlier and drag it to the ''datapacks'' folder.
+# Extract the ZIP folder.
+# Drag the folder that is in the extracted folder to the ''datapacks'' directory.
 
 Congratulations! You have now successfully installed Kraftabie!
+
+If this is all super confusing to you, don't worry! There will be a video version coming soon.

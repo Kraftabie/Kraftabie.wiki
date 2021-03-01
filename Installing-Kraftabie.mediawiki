@@ -1,0 +1,23 @@
+This page will teach you about how to install Kraftabie!
+==Notice==
+This installation page is only for Windows, it is unknown if Mac users can do the same thing.
+
+==Installation==
+# Locate your ''.minecraft'' folder.
+## If you don't know how to do it, press Windows Key+R on your keyboard, then type in ''%APPDATA%''.
+## It should open up the ''Roaming'' folder in the AppData folder.
+### If it doesn't just click the folder that says ''Roaming''.
+## The very first folder in the Roaming folder should be the ''.minecraft'' folder.
+# Once you have located the ''.minecraft'' folder, click ''saves''.
+# Click the folder with the same name of the world you want to put the datapack in.
+# Once you are in the world's files, click the folder that says ''datapacks''.
+## Keep the tab open, as it will be important for later on.
+# Go to the homepage of the [https://github.com/Kraftabie/kraftabie-mod Kraftabie mod page].
+# Click the green button that says '''Code'''.
+# Then, hit '''Download ZIP'''.
+# Click the blue button that says '''Save''', only click it where you want the folder to be.
+# Now, go ahead and locate the ZIP folder.
+# Once you have located it, open up the ''datapacks'' folder you opened earlier.
+# Click and hold the ZIP folder you opened earlier and drag it to the ''datapacks'' folder.
+
+Congratulations! You have now successfully installed Kraftabie!
